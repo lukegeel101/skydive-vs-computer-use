@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/lukegeel101/skydive-vs-computer-use/actions/workflows/tests.yml"><img src="https://github.com/lukegeel101/skydive-vs-computer-use/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/scored%20runs-108-257de0" alt="108 scored runs">
-  <img src="https://img.shields.io/badge/python-no%20dependencies-00b894" alt="Python, no dependencies">
+  <img src="https://img.shields.io/badge/scored%20runs-108-257de0?style=flat" alt="108 scored runs">
+  <img src="https://img.shields.io/badge/python-no%20dependencies-00b894?style=flat" alt="Python, no dependencies">
   <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT license">
 </p>
 
